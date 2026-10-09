@@ -1,0 +1,218 @@
+<h1 align="center">
+	<a href="https://github.com/n10l/awesome-future-engineer"><img src="media/banner.jpg" width="100%" alt="Awesome Future Engineer"></a>
+</h1>
+
+<p align="center">
+	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+</p>
+
+> What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
+
+<p align="center">Updated regularly · Last update 9 October 2026 · <a href="contributing.md">Add a resource</a></p>
+
+## Contents
+
+- [Computer Science](#computer-science)
+- [Electronics & Communication](#electronics--communication)
+
+## Computer Science
+
+> **Focus on:** How LLMs are trained and used · Working with coding agents · LLM apps (RAG, tools, evals) · Math for ML · Cybersecurity, including AI security · Rust for fast, safe systems code · DSA and code review · Systems (OS, networks, databases, distributed) · Shipping (Git, CI/CD, cloud) · Proof of work
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/nilbuild/developer-roadmap"><img src="https://opengraph.githubassets.com/awesome/nilbuild/developer-roadmap" width="32%" alt="nilbuild/developer-roadmap: Source of roadmap.sh: interactive roadmaps and guides for CS, AI, DevOps, security and more."></a>
+	<a href="https://github.com/rasbt/LLMs-from-scratch"><img src="https://opengraph.githubassets.com/awesome/rasbt/LLMs-from-scratch" width="32%" alt="rasbt/LLMs-from-scratch: Official code for building, pretraining and fine-tuning a GPT-style LLM in PyTorch, step by step."></a>
+	<a href="https://github.com/anthropics/skills"><img src="https://opengraph.githubassets.com/awesome/anthropics/skills" width="32%" alt="anthropics/skills: Anthropic's official public repo of skills: packaged instructions, metadata and resources for agents."></a>
+</p>
+
+### AI-Era Roadmap
+
+- [AI Engineer Roadmap](https://roadmap.sh/ai-engineer) - Interactive 2026 roadmap on roadmap.sh covering prompting, embeddings, RAG, agents, MCP and evals.
+- [Teach Yourself Computer Science](https://teachyourselfcs.com/) - Self-study guide to nine core CS subjects, recommending one textbook and one lecture series for each.
+- [Teach Yourself Programming in Ten Years](https://www.norvig.com/21-days.html) - Peter Norvig's classic essay on why real programming skill takes years of deliberate practice.
+- [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) - Keynote from 2025 on Software 3.0, LLMs as a new kind of computer and apps with partial autonomy.
+- [The 70% Problem: Hard Truths About AI-Assisted Coding](https://addyo.substack.com/p/the-70-problem-hard-truths-about) - Addy Osmani on why AI gets you most of the way and why the final stretch still needs engineering skill.
+- [Stack Overflow Developer Survey 2026: AI](https://survey.stackoverflow.co/2026/ai) - Survey data on how developers use AI coding assistants and agents, and how far they trust the output.
+- [AI Fluency for students](https://anthropic.skilljar.com/ai-fluency-for-students) - Free Anthropic course on using AI responsibly to support learning, career planning and academic work.
+
+### AI & Machine Learning
+
+- [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) - Karpathy's video course building backprop, language models, GPT and a tokenizer from scratch in code.
+- [Practical Deep Learning for Coders](https://course.fast.ai/) - Free fast.ai course on training and deploying deep learning models, for people who can already code.
+- [Stanford CS229: Machine Learning](https://cs229.stanford.edu/) - Stanford's core ML course on supervised and unsupervised learning, with public lecture notes.
+- [Stanford CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/) - Stanford course on neural networks for visual recognition, with public notes and assignments.
+- [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) - Stanford course building an LLM end to end: tokenizer, transformer, kernels, scaling, data and RL.
+- [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - Free course on transformers, fine-tuning and building with LLMs using the Hugging Face ecosystem.
+- [Mathematics for Machine Learning](https://mml-book.github.io/) - Free textbook on the linear algebra, calculus, probability and optimization behind ML.
+- [Kaggle Learn](https://www.kaggle.com/learn) - Free hands-on micro-courses in Python, Pandas, machine learning and more, run in browser notebooks.
+- [nanochat](https://github.com/karpathy/nanochat) - Minimal, hackable LLM pipeline from tokenizer to pretraining, SFT, RL and chat, on a single GPU node.
+- [ML for Beginners](https://github.com/microsoft/ML-For-Beginners) - Microsoft's 12-week, 26-lesson classic machine learning curriculum with 52 quizzes.
+- [LLM Course](https://github.com/mlabonne/llm-course) - Free roadmaps and Colab notebooks for learning LLMs, from fundamentals to advanced topics.
+
+### Building With AI
+
+- [Anthropic Academy](https://anthropic.skilljar.com/) - Free Anthropic courses on Claude Code, the Claude API, MCP, Agent Skills and subagents.
+- [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) - Anthropic's guide to agent design, from simple composable workflow patterns to autonomous agents.
+- [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course) - Free course on agent fundamentals with smolagents, LlamaIndex and LangGraph, plus free certificates.
+- [Model Context Protocol](https://modelcontextprotocol.io/) - Official docs and spec for the open protocol that connects AI applications to tools and data.
+- [AGENTS.md](https://agents.md/) - Open format for README-style instructions that guide coding agents, used by 60k+ open source projects.
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft's 18-lesson course on building AI agents, with code samples.
+- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Microsoft's 21-lesson course on building generative AI applications.
+- [CS146S: The Modern Software Developer](https://themodernsoftware.dev/) - Stanford course on AI-native development: coding agents, MCP, agent skills and spec-driven workflows.
+- [The Context Course](https://huggingface.co/learn/context-course) - Hugging Face course on context engineering for code agents: skills, MCP, sub-agents and hooks.
+- [AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/) - Hamel Husain's FAQ on testing LLM apps: error analysis, LLM judges and evaluating RAG and agents.
+- [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques) - Over 40 notebook tutorials on RAG, from chunking and reranking to graph RAG and agentic RAG.
+
+### Cybersecurity
+
+- [Web Security Academy](https://portswigger.net/web-security) - Free PortSwigger training with interactive labs on web vulnerabilities such as XSS and SQL injection.
+- [CyLab Security Academy](https://cylabacademy.org/) - Carnegie Mellon's free CTF learning platform, formerly picoCTF, with 500+ practice challenges.
+- [OverTheWire Wargames](https://overthewire.org/wargames/) - Wargames that teach Linux, shell and security concepts, starting with Bandit for beginners.
+- [pwn.college](https://pwn.college/) - Arizona State University's free, hands-on platform for learning to hack, from basics to exploitation.
+- [OWASP Top 10:2025](https://top10.owasp.org/2025/) - Reference list of the ten most critical web application security risks, updated for 2025.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) - Ranked risks for LLM apps, such as prompt injection and excessive agency, with an agentic Top 10.
+- [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) - Concise, practical guidance on specific application security topics, also published as a website.
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - Payloads and bypass techniques for web application security testing and CTFs.
+
+### Programming Languages
+
+- [The Rust Programming Language](https://doc.rust-lang.org/book/) - The official Rust book, free online, from your first program to ownership, traits and async.
+- [Rustlings](https://github.com/rust-lang/rustlings) - Small exercises that get you reading and writing Rust in the terminal.
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/) - Runnable examples that teach Rust one small program at a time.
+- [Comprehensive Rust](https://google.github.io/comprehensive-rust/) - Google's free multi-day Rust course, used to train its Android engineers.
+- [Take Your First Steps with Rust](https://learn.microsoft.com/en-us/training/paths/rust-first-steps/) - Free Microsoft Learn path on Rust basics, error handling and testing.
+- [Exercism Rust Track](https://exercism.org/tracks/rust) - Free Rust practice problems with optional feedback from human mentors.
+- [Crust of Rust](https://www.youtube.com/@jonhoo) - Jon Gjengset digs into Rust internals, from lifetimes to async, in long-form streams.
+- [Let's Get Rusty](https://www.youtube.com/@letsgetrusty) - Beginner-friendly videos that walk through the Rust book and real projects.
+
+### DSA & Problem Solving
+
+- [LeetCode](https://leetcode.com/) - Interview-style coding problems with weekly contests and discussions; premium tier is optional.
+- [Codeforces](https://codeforces.com/) - Competitive programming platform with frequent rated contests and a large problem archive.
+- [NeetCode](https://neetcode.io/roadmap) - Interview prep with a structured problem roadmap, video explanations and 1,000+ problems.
+- [Striver's A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet) - Sequenced sheet of about 495 DSA problems from basics to advanced, popular for placement prep.
+- [CSES Problem Set](https://cses.fi/problemset/) - Collection of 400 classic algorithm problems grouped by topic, with an online judge.
+- [Algorithms for Competitive Programming](https://cp-algorithms.com/) - In-depth articles on algorithms and data structures, translated and expanded from e-maxx.
+- [MIT 6.006 Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) - MIT algorithms course with lecture videos, notes and problem sets from Spring 2020.
+- [Hello Algo](https://github.com/krahets/hello-algo) - Animated data structures and algorithms book with runnable code in 10+ languages; English edition.
+- [The Algorithms - Python](https://github.com/TheAlgorithms/Python) - Large collection of classic algorithms implemented in Python, open to community contributions.
+
+### Core CS
+
+- [CS50x](https://cs50.harvard.edu/x/) - Harvard's free intro to computer science covering C, Python, SQL, web development and AI.
+- [OSSU Computer Science](https://github.com/ossu/computer-science) - Free, community-curated path through a complete undergraduate CS curriculum using open courses.
+- [MIT OpenCourseWare](https://ocw.mit.edu/) - Free lecture videos, notes and problem sets from MIT courses, including core EECS subjects.
+- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) - MIT course on the shell, Git, debugging and tooling; the 2026 edition adds an agentic coding lecture.
+- [Nand2Tetris](https://www.nand2tetris.org/) - Free course materials for building a general-purpose computer and its software stack from NAND gates up.
+- [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) - MIT discrete math and proof techniques for CS, with lecture videos, notes and problem sets.
+- [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Community-maintained index of freely available programming and CS books in many languages.
+- [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) - Index of university computer science courses with full video lectures, grouped by subject.
+- [Full Stack Open](https://fullstackopen.com/en/) - University of Helsinki's free course on React, Node.js, MongoDB, GraphQL and TypeScript.
+
+### Systems
+
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) - Free OS textbook on virtualization, concurrency and persistence, available chapter by chapter.
+- [MIT 6.1810 Operating System Engineering](https://pdos.csail.mit.edu/6.1810/) - MIT OS course with xv6 kernel labs on page tables, traps, copy-on-write, locks and file systems.
+- [CMU 15-445/645 Intro to Database Systems](https://15445.courses.cs.cmu.edu/) - CMU course on the design and implementation of database management systems; Fall 2026 edition.
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) - MIT graduate course with paper readings and labs building MapReduce, Raft and sharded key/value stores.
+- [CMU 15-213 Introduction to Computer Systems](https://www.cs.cmu.edu/~213/) - CMU systems course based on CS:APP covering machine-level code, memory, networking and concurrency.
+- [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/) - Companion site for the Kurose and Ross textbook, with free lectures, slides, Wireshark labs and problems.
+- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) - Free, approachable guide to sockets programming in C.
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) - Guide to designing large-scale systems, with exercises and Anki flashcards for interview prep.
+- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) - Free 9-week DataTalks.Club course on building production-ready data pipelines.
+
+### Cloud & DevOps
+
+- [AWS Educate](https://aws.amazon.com/education/awseducate/) - No-cost AWS training, hands-on labs and digital badges for students; no credit card needed.
+- [Microsoft Learn](https://learn.microsoft.com/en-us/training/) - Free interactive modules and learning paths on Azure, AI and other Microsoft technologies.
+- [Docker Learn](https://docs.docker.com/learn/) - Official guided learning paths, videos and hands-on guides for building and running containers.
+- [Kubernetes Tutorials](https://kubernetes.io/docs/tutorials/) - Official hands-on tutorials for deploying, exposing, scaling and configuring apps on Kubernetes.
+- [Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) - Free Linux Foundation course on working with Linux through both the desktop and command line.
+- [90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) - Community learning map covering DevOps principles, processes, tooling and use cases.
+- [DevOps Exercises](https://github.com/bregman-arie/devops-exercises) - Question bank on Linux, Docker, Kubernetes, Terraform, cloud, networking and SRE topics.
+
+### Projects & Open Source
+
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Tutorials for recreating technologies such as Git, Redis, databases and compilers from scratch.
+- [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) - Curated list of project-based programming tutorials, grouped by language.
+- [First Contributions](https://github.com/firstcontributions/first-contributions) - Hands-on tutorial for making your first open source pull request.
+- [Good First Issue](https://goodfirstissue.dev/) - Curated beginner-friendly issues from popular open source projects.
+- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/) - GitHub's Open Source Guide to finding a project and making your first contributions.
+- [Awesome for Beginners](https://github.com/MunGell/awesome-for-beginners) - List of open source projects with beginner-friendly issues, grouped by language.
+- [Coding Challenges](https://codingchallenges.fyi/) - Real-world build challenges, each designed to take under 8 hours, solvable in any language.
+- [Crafting Interpreters](https://craftinginterpreters.com/) - Free online book on implementing a full-featured scripting language with closures, classes and GC.
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - More than 100 open source AI agent, agent skill and RAG app examples to study and extend.
+
+## Electronics & Communication
+
+> **Focus on:** Open-source chip design, RTL to GDS (OpenROAD, LibreLane, Tiny Tapeout) · Design verification (cocotb, Verilator) · Edge AI and TinyML · RISC-V, embedded and RTOS (Zephyr) · 5G/6G and software-defined radio
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/iic-jku/IIC-OSIC-TOOLS"><img src="https://opengraph.githubassets.com/awesome/iic-jku/IIC-OSIC-TOOLS" width="32%" alt="iic-jku/IIC-OSIC-TOOLS: All-in-one Docker image of open-source tools for SKY130, GF180 and IHP analog and digital chip design."></a>
+	<a href="https://github.com/The-OpenROAD-Project/OpenROAD"><img src="https://opengraph.githubassets.com/awesome/The-OpenROAD-Project/OpenROAD" width="32%" alt="The-OpenROAD-Project/OpenROAD: Autonomous open-source toolchain that takes digital designs from RTL to GDSII layout."></a>
+	<a href="https://github.com/librelane/librelane"><img src="https://opengraph.githubassets.com/awesome/librelane/librelane" width="32%" alt="librelane/librelane: ASIC implementation flow infrastructure and community successor to OpenLane for open-PDK tapeouts."></a>
+</p>
+
+### AI-Era Skills
+
+- [Machine Learning Systems](https://mlsysbook.ai/) - Free Harvard textbook on AI systems engineering, from TinyML microcontrollers to datacenter clusters.
+- [Edge Impulse](https://www.edgeimpulse.com/) - Platform to collect sensor data, train models and deploy them to microcontrollers, with a free Developer plan.
+- [TensorFlow Lite for Microcontrollers](https://github.com/tensorflow/tflite-micro) - Runtime for running deep learning models on bare-metal microcontrollers and DSPs with kilobytes of memory.
+- [Tiny Machine Learning Open Education Initiative (TinyMLedu)](https://tinyml.seas.harvard.edu/) - Harvard-led hub of free TinyML courses, teaching materials and SciTinyML workshops.
+- [ChipVerify](https://chipverify.com/) - Free tutorials on Verilog, SystemVerilog, UVM, timing and formal verification, with a browser-based lab.
+- [Introduction to RISC-V (LFD110)](https://training.linuxfoundation.org/training/introduction-to-riscv-lfd110/) - Free self-paced Linux Foundation course on the RISC-V ISA, assembly programming, toolchains and ecosystem.
+- [PySDR](https://pysdr.org/) - Free online textbook introducing wireless communications, DSP and software-defined radio using Python.
+- [Sionna](https://github.com/NVlabs/sionna) - NVIDIA open-source library for GPU-accelerated, differentiable simulation of 5G and 6G communication systems.
+
+### Core Subjects
+
+- [6.002 Circuits and Electronics (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/) - MIT's first undergraduate course in electrical engineering, covering circuit analysis and electronics.
+- [Neso Academy](https://www.youtube.com/@nesoacademy) - Free lecture series on network theory, signals, digital electronics and other core EE subjects.
+- [ALL ABOUT ELECTRONICS](https://www.youtube.com/@ALLABOUTELECTRONICS) - Tutorials on analog electronics, filters, data converters and communication systems.
+- [MIT 6.003 Signals and Systems](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/) - Continuous and discrete signals, transforms and feedback, with video lectures.
+- [All About Circuits Textbook](https://www.allaboutcircuits.com/textbook/) - Free online textbook on DC and AC circuits, semiconductors and digital logic.
+
+### Tools & Software
+
+- [KiCad](https://www.kicad.org/) - Open-source electronics design suite for schematics, PCB layout and 3D board viewing.
+- [ngspice](https://ngspice.sourceforge.io/) - Open-source SPICE simulator for analog, digital and mixed-signal circuits.
+- [Yosys](https://yosyshq.net/yosys/) - Open-source framework for Verilog RTL synthesis used in FPGA and ASIC flows.
+- [Verilator](https://www.veripool.org/verilator/) - Fast open-source SystemVerilog simulator and linter that compiles RTL into C++.
+- [cocotb](https://www.cocotb.org/) - Python framework for writing testbenches that verify VHDL and SystemVerilog RTL.
+- [IHP Open PDK](https://github.com/IHP-GmbH/IHP-Open-PDK) - 130 nm BiCMOS (SG13G2) process design kit for analog, mixed-signal and RF design.
+- [AMD Vivado](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html) - FPGA and adaptive SoC design suite from AMD with a free Basic license tier.
+- [Zephyr RTOS](https://www.zephyrproject.org/) - Linux Foundation real-time operating system for connected, resource-constrained embedded devices.
+- [GNU Radio](https://www.gnuradio.org/) - Free software toolkit for building software-defined radio and signal processing systems.
+- [Wokwi](https://wokwi.com/) - Browser-based simulator for ESP32, STM32, Arduino and Raspberry Pi Pico projects with sensors and Wi-Fi.
+
+### Projects & Practice
+
+- [HDLBits](https://hdlbits.01xz.net/wiki/Main_Page) - Collection of small Verilog circuit design exercises with instant simulation-based feedback.
+- [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) - Low-cost RP2350 microcontroller board with user-selectable Arm Cortex-M33 or RISC-V Hazard3 cores.
+- [PYNQ](https://www.pynq.io/) - Open-source AMD framework to program FPGA-based adaptive SoCs using Python and Jupyter notebooks.
+
+### Competitions & Programs
+
+- [Tiny Tapeout](https://tinytapeout.com/) - Educational project that puts small community designs onto shared real silicon at low cost.
+- [SSCS PICO Open-Source Chipathon](https://sscs.ieee.org/technical-committees/tc-ose/sscs-pico-design-contest/) - IEEE SSCS contest where teams design and tape out chips using open-source EDA tools and open PDKs.
+- [IEEE Signal Processing Cup](https://signalprocessingsociety.org/community-involvement/signal-processing-cup) - Annual IEEE student team competition on real-world signal processing problems.
+
+### Communities & Channels
+
+- [r/embedded](https://www.reddit.com/r/embedded/) - Reddit community for embedded systems engineers discussing firmware, MCUs, RTOS and careers.
+- [EEVblog Forum](https://www.eevblog.com/forum/) - Large electronics engineering forum covering design, test equipment, repair and career questions.
+- [FOSSi Foundation](https://fossi-foundation.org/) - Non-profit stewarding the free and open-source silicon movement, its projects and events.
+- [Phil's Lab](https://www.youtube.com/@PhilsLab) - Videos on PCB design, analog and digital hardware, control systems and DSP.
+- [Ben Eater](https://www.youtube.com/@BenEater) - Builds computers and networks from scratch on breadboards, explaining every chip.
+
+## Contributing
+
+Contributions are welcome! Read the [contribution guidelines](contributing.md) first.
+
+## Footnotes
+
+Free stuff first; anything paid says so. Course numbers and program dates change every year, so double-check on the official page.

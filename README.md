@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 9 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 10 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 

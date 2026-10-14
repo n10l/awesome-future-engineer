@@ -8,12 +8,13 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 10 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 14 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Computer Science](#computer-science)
 - [Electronics & Communication](#electronics--communication)
+- [Electrical & Electronics](#electrical--electronics)
 
 ## Computer Science
 
@@ -208,6 +209,63 @@
 - [FOSSi Foundation](https://fossi-foundation.org/) - Non-profit stewarding the free and open-source silicon movement, its projects and events.
 - [Phil's Lab](https://www.youtube.com/@PhilsLab) - Videos on PCB design, analog and digital hardware, control systems and DSP.
 - [Ben Eater](https://www.youtube.com/@BenEater) - Builds computers and networks from scratch on breadboards, explaining every chip.
+
+## Electrical & Electronics
+
+> **Focus on:** EV powertrains and motor drives (SimpleFOC, VESC) · Battery modelling and BMS (PyBaMM, foxBMS) · SiC/GaN power electronics and HIL testing · Smart grids and renewables (pvlib, pandapower) · AI and optimisation for grids (Grid2Op, PyPSA)
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/pybamm-team/PyBaMM"><img src="https://opengraph.githubassets.com/awesome/pybamm-team/PyBaMM" width="32%" alt="pybamm-team/PyBaMM: Python library for fast, flexible physics-based battery modelling and simulation."></a>
+	<a href="https://github.com/PyPSA/PyPSA"><img src="https://opengraph.githubassets.com/awesome/PyPSA/PyPSA" width="32%" alt="PyPSA/PyPSA: Python framework for optimising power systems with renewables, storage and sector coupling."></a>
+	<a href="https://github.com/simplefoc/Arduino-FOC"><img src="https://opengraph.githubassets.com/awesome/simplefoc/Arduino-FOC" width="32%" alt="simplefoc/Arduino-FOC: Arduino library and shield project implementing field-oriented control for BLDC and stepper motors."></a>
+</p>
+
+### AI-Era Skills
+
+- [Battery University](https://batteryuniversity.com/) - Free educational site explaining battery chemistries, charging, ageing and safety.
+- [pvlib python](https://github.com/pvlib/pvlib-python) - Documented functions for simulating the performance of photovoltaic energy systems.
+- [Grid2Op](https://github.com/Grid2op/grid2op) - Testbed for sequential decision-making and reinforcement learning agents that operate power grids.
+
+### Core Subjects
+
+- [6.622 Power Electronics (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/) - MIT course on modelling, analysis, design and control of circuits for energy conversion.
+- [The Engineering Mindset](https://www.youtube.com/@EngineeringMindset) - Animated explainers on electricity basics, three-phase power, electric motors and building electrical systems.
+- [ElectroBOOM](https://www.youtube.com/@ElectroBOOM) - Electrical engineer's humorous experiments that explain circuits, power and electrical safety.
+- [MIT 6.061 Introduction to Electric Power Systems](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/) - Power flow, transformers, machines and the basics of grid operation.
+- [MIT 6.334 Power Electronics](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/) - Converter topologies, magnetics, control and design for real power circuits.
+
+### Tools & Software
+
+- [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) - Free SPICE simulator from Analog Devices for analog and switching power circuits.
+- [MATLAB for Students](https://www.mathworks.com/products/matlab/student.html) - Student access to MATLAB and Simulink through campus-wide licenses or the paid Student Suite.
+- [pandapower](https://www.pandapower.org/) - Python tool for power system modelling, load flow, short-circuit and optimal power flow analysis.
+- [OpenModelica](https://openmodelica.org/) - Open-source Modelica environment for modelling and simulating multi-domain physical systems.
+- [Scilab](https://www.scilab.org/) - Open-source numerical computing software with Xcos for block-diagram system simulation.
+- [System Advisor Model (SAM)](https://sam.nlr.gov/) - Free performance and financial model for estimating the cost of energy of grid-connected power projects.
+
+### Projects & Practice
+
+- [VESC Project](https://vesc-project.com/) - Open-source motor controller firmware and tools used from small multicopters to electric vehicles.
+- [foxBMS](https://foxbms.org/) - Open-source research and development platform for lithium-ion battery management systems from Fraunhofer.
+- [OpenEVSE](https://openevse.com/) - Open-source EV charging station hardware and firmware, available as DIY kits and J1772 controllers.
+- [OpenEnergyMonitor](https://openenergymonitor.org/) - Open-source hardware and software for monitoring electricity, solar, storage and heat pumps.
+
+### Competitions & Programs
+
+- [IEEE International Future Energy Challenge (IFEC)](https://www.ieee-pels.org/membership/international-future-energy-challenge/) - IEEE PELS competition where university teams build power electronics prototypes for efficient energy use.
+
+### Certifications & Internships
+
+- [HIL Academy](https://hil.academy/) - Free Typhoon HIL courses on hardware-in-the-loop testing of power electronics, microgrids and test automation.
+
+### Communities & Channels
+
+- [IEEE Power & Energy Society](https://ieee-pes.org/) - IEEE society for power and energy engineering with publications, conferences and student membership.
+- [IEEE Power Electronics Society](https://www.ieee-pels.org/) - IEEE society for power electronics with student competitions, webinars and conferences.
+- [r/ElectricalEngineering](https://www.reddit.com/r/ElectricalEngineering/) - Reddit community for electrical engineering students and professionals.
+- [EEVblog](https://www.youtube.com/@EEVblog) - Dave Jones on electronics design, test gear and teardowns.
 
 ## Contributing
 

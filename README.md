@@ -8,13 +8,15 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 14 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 20 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Computer Science](#computer-science)
 - [Electronics & Communication](#electronics--communication)
 - [Electrical & Electronics](#electrical--electronics)
+- [Mechanical Engineering](#mechanical-engineering)
+- [Automobile Engineering](#automobile-engineering)
 
 ## Computer Science
 
@@ -266,6 +268,97 @@
 - [IEEE Power Electronics Society](https://www.ieee-pels.org/) - IEEE society for power electronics with student competitions, webinars and conferences.
 - [r/ElectricalEngineering](https://www.reddit.com/r/ElectricalEngineering/) - Reddit community for electrical engineering students and professionals.
 - [EEVblog](https://www.youtube.com/@EEVblog) - Dave Jones on electronics design, test gear and teardowns.
+
+## Mechanical Engineering
+
+> **Focus on:** Python for engineering data · ML for design and surrogate models · Physics-informed ML for faster CFD/FEA · CAD as code (CadQuery, FreeCAD scripting) · Vision-based inspection and robotics
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/lululxvi/deepxde"><img src="https://opengraph.githubassets.com/awesome/lululxvi/deepxde" width="32%" alt="lululxvi/deepxde: Library for physics-informed neural networks and neural operators that solve forward and inverse PDE problems."></a>
+	<a href="https://github.com/FreeCAD/FreeCAD"><img src="https://opengraph.githubassets.com/awesome/FreeCAD/FreeCAD" width="32%" alt="FreeCAD/FreeCAD: Parametric 3D modeler with Part Design, FEM, CAM and BIM workbenches plus Python scripting."></a>
+	<a href="https://github.com/CadQuery/cadquery"><img src="https://opengraph.githubassets.com/awesome/CadQuery/cadquery" width="32%" alt="CadQuery/cadquery: Python framework for scripting parametric CAD models on the OpenCASCADE kernel, with STEP and STL export."></a>
+</p>
+
+### AI-Era Skills
+
+- [Zoo Design Studio](https://zoo.dev/design-studio) - AI-native CAD application with a built-in conversational CAD agent; the desktop version is free to download.
+- [Anomalib](https://github.com/open-edge-platform/anomalib) - Library of deep-learning anomaly detection models for visual defect inspection on industrial images.
+
+### Core Subjects
+
+- [The Efficient Engineer](https://www.youtube.com/@TheEfficientEngineer) - Animated explainers on mechanics of materials, fluid mechanics, thermodynamics and machine design topics.
+- [MIT 2.001 Mechanics & Materials I](https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/) - Stress, strain, beams and failure, with lecture notes, problem sets and exams.
+- [MIT 2.003SC Engineering Dynamics](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/) - Self-paced course on rigid-body dynamics and vibration, with full video lectures.
+- [MIT 2.007 Design and Manufacturing I](https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/) - MIT's classic robot-building course on mechanisms, materials and manufacturing.
+
+### Tools & Software
+
+- [Onshape Education](https://www.onshape.com/en/education/) - Free cloud CAD plan for students and educators that runs in the browser with real-time collaboration.
+- [Designcenter Solid Edge Student Edition](https://resources.sw.siemens.com/en-US/download-solid-edge-student-edition/) - Free professional 3D CAD from Siemens for active students; files do not open in commercial versions.
+- [Ansys Student](https://ansys.synopsys.com/academic/students) - Free student versions of Ansys simulation software, with tutorials, courses and a learning forum.
+- [OpenFOAM](https://openfoam.org/) - Open-source C++ toolbox for computational fluid dynamics, with regular releases from its foundation.
+- [PrePoMax](https://prepomax.fs.um.si/) - Open-source pre- and post-processor that gives the CalculiX FEM solver a modern graphical interface.
+- [MATLAB and Simulink Self-Paced Courses](https://matlabacademy.mathworks.com/) - MathWorks online training for MATLAB and Simulink, including free introductory Onramp courses.
+
+### Projects & Practice
+
+- [GrabCAD Community Library](https://grabcad.com/library) - Free library of user-uploaded CAD models for studying real designs and reusing parts in projects.
+
+### Certifications & Programs
+
+- [Ansys Innovation Courses](https://innovationspace.ansys.com/courses/) - Free online courses on engineering physics, simulation methods and Ansys software.
+
+### Communities & Channels
+
+- [r/MechanicalEngineering](https://www.reddit.com/r/MechanicalEngineering/) - Large subreddit for mechanical engineering design questions, career advice and industry discussion.
+- [FreeCAD Forum](https://forum.freecad.org/) - Official support and development forum for users and contributors of the open-source CAD modeler.
+
+## Automobile Engineering
+
+> **Focus on:** EV powertrain, battery packs and BMS · Battery modelling with PyBaMM · ADAS and autonomy software (openpilot, CARLA) · CAN bus and software-defined vehicles · Model-based design and simulation
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/commaai/openpilot"><img src="https://opengraph.githubassets.com/awesome/commaai/openpilot" width="32%" alt="commaai/openpilot: Robotics OS that upgrades driver assistance on 300+ supported cars; a real ADAS codebase."></a>
+	<a href="https://github.com/carla-simulator/carla"><img src="https://opengraph.githubassets.com/awesome/carla-simulator/carla" width="32%" alt="carla-simulator/carla: Simulator for developing, training and validating autonomous driving systems."></a>
+	<a href="https://github.com/hardbyte/python-can"><img src="https://opengraph.githubassets.com/awesome/hardbyte/python-can" width="32%" alt="hardbyte/python-can: Python library for sending, receiving and logging CAN bus messages across many hardware interfaces."></a>
+</p>
+
+### AI-Era Skills
+
+- [Self-Driving Cars Specialization](https://www.coursera.org/specializations/self-driving-cars) - Four-course University of Toronto series on state estimation, perception and motion planning for vehicles.
+- [CAN Bus Explained](https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial) - Free illustrated introduction to CAN bus frames, protocols and data logging, written by a CAN logger vendor.
+
+### Core Subjects
+
+- [Engineering Explained](https://www.youtube.com/@EngineeringExplained) - Explainers on engines, EV powertrains, tyres, aerodynamics and vehicle physics.
+- [WeberAuto](https://www.youtube.com/@WeberAuto) - Weber State University automotive lectures on EVs, hybrids and modern vehicle systems.
+- [Introduction to Battery-Management Systems](https://www.coursera.org/learn/battery-management-systems) - University of Colorado course on cell models, state of charge and BMS design; free to audit.
+
+### Tools & Software
+
+- [Project Chrono](https://github.com/projectchrono/chrono) - C++ multiphysics and multibody dynamics engine with a vehicle module for suspension, tyre and terrain studies.
+- [SavvyCAN](https://github.com/collin80/SavvyCAN) - Cross-platform Qt tool for capturing, decoding and reverse-engineering CAN bus traffic.
+
+### Competitions
+
+- [ISIEINDIA Skill Competitions](https://isieindia.com/student-skill-emobility-competitions/) - Imperial Society of Innovative Engineers' solar vehicle, student formula, go-kart and e-bike contests.
+- [KPIT Sparkle](https://sparkle.kpit.com/) - KPIT's annual student innovation contest; the 2027 edition advertises prizes worth over 17 lakh rupees.
+- [Formula Student Germany](https://www.formulastudent.de/) - International Formula Student event at Hockenheim with combustion, electric and driverless classes.
+- [Formula Student](https://www.imeche.org/events/formula-student) - IMechE's student motorsport competition for combustion, electric and driverless race cars.
+- [Shell Eco-marathon](https://www.shellecomarathon.com/) - Student teams design and drive the most energy-efficient vehicle they can build.
+
+### Certifications & Programs
+
+- [MathWorks Support for Formula Bharat](https://in.mathworks.com/academia/student-competitions/formula-bharat.html) - MathWorks page for Formula Bharat teams offering MATLAB and Simulink software and learning resources.
+
+### Communities & Channels
+
+- [r/FSAE](https://www.reddit.com/r/FSAE/) - Subreddit for Formula SAE and Formula Student team members discussing design, rules and testing.
+- [Munro Live](https://www.youtube.com/@MunroLive) - Teardown and benchmarking videos analysing EV design, manufacturing and cost.
 
 ## Contributing
 

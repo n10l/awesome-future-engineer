@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 20 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 24 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Electrical & Electronics](#electrical--electronics)
 - [Mechanical Engineering](#mechanical-engineering)
 - [Automobile Engineering](#automobile-engineering)
+- [Aerospace Engineering](#aerospace-engineering)
 
 ## Computer Science
 
@@ -359,6 +360,55 @@
 
 - [r/FSAE](https://www.reddit.com/r/FSAE/) - Subreddit for Formula SAE and Formula Student team members discussing design, rules and testing.
 - [Munro Live](https://www.youtube.com/@MunroLive) - Teardown and benchmarking videos analysing EV design, manufacturing and cost.
+
+## Aerospace Engineering
+
+> **Focus on:** Design optimisation (AeroSandbox, OpenMDAO) · CFD with adjoint optimisation (SU2) · ML for predictive maintenance · Drone autonomy with ROS 2 and PX4 · Spacecraft GNC simulation
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/peterdsharpe/AeroSandbox"><img src="https://opengraph.githubassets.com/awesome/peterdsharpe/AeroSandbox" width="32%" alt="peterdsharpe/AeroSandbox: Python framework for aircraft design optimization using automatic differentiation and fast physics models."></a>
+	<a href="https://github.com/su2code/SU2"><img src="https://opengraph.githubassets.com/awesome/su2code/SU2" width="32%" alt="su2code/SU2: CFD and multiphysics suite with adjoint solvers for aerodynamic shape optimization."></a>
+	<a href="https://github.com/OpenMDAO/OpenMDAO"><img src="https://opengraph.githubassets.com/awesome/OpenMDAO/OpenMDAO" width="32%" alt="OpenMDAO/OpenMDAO: NASA-developed Python framework for multidisciplinary design analysis and gradient-based optimization."></a>
+</p>
+
+### AI-Era Skills
+
+- [NASA Prognostics Data Set Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) - NASA Ames run-to-failure datasets, including C-MAPSS turbofan and battery data, for prognostics ML.
+
+### Core Subjects
+
+- [Unified Engineering I, II, III, & IV (MIT OpenCourseWare)](https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/) - MIT's integrated sophomore aero-astro sequence on fluids, thermodynamics, structures, signals and systems.
+- [Introduction to Aerospace Flight Vehicles](https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/) - Free open textbook by J. Gordon Leishman of Embry-Riddle covering aerodynamics, performance and design.
+- [MIT 16.100 Aerodynamics](https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/) - Potential flow, airfoils, finite wings and compressible flow.
+- [Introduction to Aeronautical Engineering (TU Delft)](https://www.edx.org/learn/aeronautical-engineering/delft-university-of-technology-introduction-to-aeronautical-engineering) - Aerodynamics, flight mechanics, propulsion and structures from TU Delft; free to audit.
+
+### Tools & Software
+
+- [OpenVSP](https://openvsp.org/) - NASA parametric aircraft geometry tool with the built-in VSPAERO solver for rapid concept studies.
+- [flow5](https://flow5.tech/flow5.html) - GPLv3 potential-flow solver for wings, planes and sails; open-source successor to the discontinued XFLR5.
+- [OpenRocket](https://openrocket.info/) - Free model rocket design and flight simulation software with stability and trajectory analysis.
+- [NASA CEA](https://github.com/nasa/cea) - Chemical equilibrium solver for rocket engine performance, combustion and thermodynamic property calculations.
+- [Basilisk](https://github.com/AVSLab/basilisk) - Astrodynamics simulation framework for spacecraft dynamics, guidance, navigation and control studies.
+
+### Projects & Practice
+
+- [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) - Flight control stack for multicopter, fixed-wing and VTOL drones used in research and industry.
+- [ArduPilot](https://github.com/ArduPilot/ardupilot) - Autopilot firmware for planes, copters, rovers and boats, widely used by student UAV teams.
+
+### Competitions
+
+- [CanSat Competition](https://www.cansatcompetition.com/) - AAS design-build-launch contest for university teams; the 2027 launch is in Monterey, Virginia.
+- [NASA Space Apps Challenge](https://www.spaceappschallenge.org/) - Global hackathon where teams build solutions using NASA and partner space-agency open data.
+- [University Rover Challenge](https://urc.marssociety.org/) - Mars Society rover design contest; URC 2027 finals are at the Mars Desert Research Station in Utah.
+- [AIAA Design/Build/Fly](https://www.aiaa.org/dbf) - University teams design, build and fly a radio-controlled aircraft to a new mission each year.
+
+### Communities & Channels
+
+- [r/AerospaceEngineering](https://www.reddit.com/r/AerospaceEngineering/) - Subreddit for aerospace students and engineers discussing careers, design and analysis.
+- [ArduPilot Discourse](https://discuss.ardupilot.org/) - Official forum for drone builders and developers using the open-source autopilot.
+- [Scott Manley](https://www.youtube.com/@scottmanley) - Explainers on rocketry, orbital mechanics and current spaceflight missions.
 
 ## Contributing
 

@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 24 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 28 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Mechanical Engineering](#mechanical-engineering)
 - [Automobile Engineering](#automobile-engineering)
 - [Aerospace Engineering](#aerospace-engineering)
+- [Civil Engineering](#civil-engineering)
 
 ## Computer Science
 
@@ -409,6 +410,53 @@
 - [r/AerospaceEngineering](https://www.reddit.com/r/AerospaceEngineering/) - Subreddit for aerospace students and engineers discussing careers, design and analysis.
 - [ArduPilot Discourse](https://discuss.ardupilot.org/) - Official forum for drone builders and developers using the open-source autopilot.
 - [Scott Manley](https://www.youtube.com/@scottmanley) - Explainers on rocketry, orbital mechanics and current spaceflight missions.
+
+## Civil Engineering
+
+> **Focus on:** OpenBIM with Python (IfcOpenShell, Bonsai) · Scripted structural and earthquake analysis (OpenSees) · Geospatial analysis (QGIS, Google Earth Engine) · Computer vision for damage detection · Data-driven transport and water networks
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/IfcOpenShell/IfcOpenShell"><img src="https://opengraph.githubassets.com/awesome/IfcOpenShell/IfcOpenShell" width="32%" alt="IfcOpenShell/IfcOpenShell: IFC library and geometry engine for reading, editing and scripting BIM models in Python."></a>
+	<a href="https://github.com/OpenSees/OpenSees"><img src="https://opengraph.githubassets.com/awesome/OpenSees/OpenSees" width="32%" alt="OpenSees/OpenSees: Finite element framework for structural and geotechnical earthquake engineering simulation."></a>
+	<a href="https://github.com/qgis/QGIS"><img src="https://opengraph.githubassets.com/awesome/qgis/QGIS" width="32%" alt="qgis/QGIS: Free open-source desktop GIS for mapping, spatial analysis and geoprocessing."></a>
+</p>
+
+### AI-Era Skills
+
+- [Bonsai](https://bonsaibim.org/) - Family of free open-source apps for authoring, reviewing and sharing native IFC BIM models.
+- [OpenSeesPy](https://openseespydoc.readthedocs.io/) - Python bindings for the OpenSees solver to script structural and seismic analyses and parametric studies.
+- [Google Earth Engine](https://earthengine.google.com/) - Cloud geospatial platform with planetary-scale satellite archives; free for noncommercial and research use.
+- [Concrete Crack Images for Classification](https://data.mendeley.com/datasets/5y9wdsg2zt/2) - Open dataset of concrete surface images with and without cracks for training crack-detection models.
+- [OSMnx](https://github.com/gboeing/osmnx) - Python package to download, model and analyse street networks and urban features from OpenStreetMap.
+
+### Core Subjects
+
+- [Practical Engineering](https://www.youtube.com/@PracticalEngineeringChannel) - Explainers on dams, roads, water systems and infrastructure failures from a civil engineer.
+- [MIT 1.050 Solid Mechanics](https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/) - Equilibrium, stress, deformation and how structural elements carry load.
+
+### Tools & Software
+
+- [Tekla Campus](https://www.tekla.com/solutions/campus) - Free access to Trimble's structural BIM, design and detailing software for students and educators.
+- [HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/) - US Army Corps of Engineers software for river hydraulics, flood modeling and sediment transport.
+- [EPANET](https://www.epa.gov/water-research/epanet) - US EPA software for modeling hydraulics and water quality in pressurized water distribution networks.
+- [Eclipse SUMO](https://eclipse.dev/sumo/) - Open-source microscopic traffic simulator for road networks, intersections and mobility studies.
+
+### Projects & Practice
+
+- [Copernicus Browser](https://browser.dataspace.copernicus.eu/) - Web viewer for searching, visualizing and downloading free Sentinel satellite imagery.
+
+### Competitions
+
+- [ASCE Concrete Canoe Competition](https://www.asce.org/communities/student-members/conferences/asce-concrete-canoe-competition) - Design-build contest combining concrete mix design, hull engineering, project management and racing.
+- [Student Steel Bridge Competition](https://www.asce.org/communities/student-members/conferences/student-steel-bridge-competition) - ASCE and AISC contest to design, fabricate and rapidly erect a roughly 20-foot scale bridge carrying 2,500 lb.
+
+### Communities & Channels
+
+- [r/civilengineering](https://www.reddit.com/r/civilengineering/) - Subreddit for civil engineering students and professionals discussing careers, codes and projects.
+- [OSArch](https://osarch.org/) - Community for architects and engineers using free software for the built environment, including open BIM.
+- [The B1M](https://www.youtube.com/@TheB1M) - Videos on major construction projects, megastructures and the future of the building industry.
 
 ## Contributing
 

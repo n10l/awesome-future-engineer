@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 2 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 3 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Automobile Engineering](#automobile-engineering)
 - [Aerospace Engineering](#aerospace-engineering)
 - [Civil Engineering](#civil-engineering)
+- [Chemical Engineering](#chemical-engineering)
 
 ## Computer Science
 
@@ -457,6 +458,47 @@
 - [r/civilengineering](https://www.reddit.com/r/civilengineering/) - Subreddit for civil engineering students and professionals discussing careers, codes and projects.
 - [OSArch](https://osarch.org/) - Community for architects and engineers using free software for the built environment, including open BIM.
 - [The B1M](https://www.youtube.com/@TheB1M) - Videos on major construction projects, megastructures and the future of the building industry.
+
+## Chemical Engineering
+
+> **Focus on:** Data science on process data · Process simulation (Aspen, DWSIM) · Equation-based optimisation (Pyomo, IDAES) · ML on molecules (RDKit) · Scientific Python (Cantera)
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/IDAES/idaes-pse"><img src="https://opengraph.githubassets.com/awesome/IDAES/idaes-pse" width="32%" alt="IDAES/idaes-pse: Pyomo-based platform for equation-oriented modeling and optimization of process and energy systems."></a>
+	<a href="https://github.com/Cantera/cantera"><img src="https://opengraph.githubassets.com/awesome/Cantera/cantera" width="32%" alt="Cantera/cantera: Toolkit for chemical kinetics, thermodynamics and transport in combustion and reactor problems."></a>
+	<a href="https://github.com/jkitchin/pycse"><img src="https://opengraph.githubassets.com/awesome/jkitchin/pycse" width="32%" alt="jkitchin/pycse: John Kitchin's Python tools and notes for numerical computing in science and chemical engineering."></a>
+</p>
+
+### AI-Era Skills
+
+- [Machine Learning for Engineers (APMonitor)](https://apmonitor.com/pds/) - Free BYU course with Python examples on data processing, regression, classification and deep learning.
+- [RDKit](https://github.com/rdkit/rdkit) - Cheminformatics toolkit for molecule handling, descriptors and fingerprints used in ML models.
+- [Pyomo](https://github.com/Pyomo/pyomo) - Python algebraic modeling language for linear, nonlinear and mixed-integer optimization problems.
+
+### Core Subjects
+
+- [LearnChemE](https://learncheme.com/) - Screencasts, interactive simulations and quizzes spanning the core chemical engineering curriculum.
+- [MIT 10.37 Chemical and Biological Reaction Engineering](https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/) - Reaction kinetics and reactor design, with lecture notes and problem sets.
+- [MIT 10.40 Chemical Engineering Thermodynamics](https://ocw.mit.edu/courses/10-40-chemical-engineering-thermodynamics-fall-2003/) - Classical thermodynamics for process work: phase equilibria, mixtures and reactions.
+
+### Tools & Software
+
+- [DWSIM](https://dwsim.org/) - Open-source steady-state and dynamic sequential-modular chemical process simulator with CAPE-OPEN support.
+- [COCO Simulator](https://www.cocosimulator.org/) - Free CAPE-OPEN compliant steady-state flowsheeting environment for chemical process simulation.
+- [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) - Free US government database of thermochemical, thermophysical and spectroscopic data for compounds.
+- [AspenTech Academic Program](https://www.aspentech.com/en/academic-program-for-education) - Institutional licensing of Aspen Plus, HYSYS and related tools; check whether your college subscribes.
+
+### Communities & Channels
+
+- [r/ChemicalEngineering](https://www.reddit.com/r/ChemicalEngineering/) - Subreddit for chemical engineering students and professionals discussing process careers and problems.
+- [Cheresources Forums](https://www.cheresources.com/invision/) - Long-running forums on process design, equipment, simulation and plant operations.
+- [USCSB](https://www.youtube.com/@USCSB) - US Chemical Safety Board videos reconstructing industrial accidents and their process safety lessons.
+
+### Competitions
+
+- [iGEM](https://igem.org/) - International synthetic biology competition where student teams engineer biological systems.
 
 ## Contributing
 

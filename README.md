@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 3 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 10 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Aerospace Engineering](#aerospace-engineering)
 - [Civil Engineering](#civil-engineering)
 - [Chemical Engineering](#chemical-engineering)
+- [Robotics & Mechatronics](#robotics--mechatronics)
 
 ## Computer Science
 
@@ -499,6 +500,73 @@
 ### Competitions
 
 - [iGEM](https://igem.org/) - International synthetic biology competition where student teams engineer biological systems.
+
+## Robotics & Mechatronics
+
+> **Focus on:** ROS 2 with Nav2 and MoveIt 2 · Robot learning (LeRobot, low-cost SO-101 arms) · GPU simulation and sim-to-real (Isaac Lab, MuJoCo) · Perception and robot foundation models · Industrial automation and PLCs
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/huggingface/lerobot"><img src="https://opengraph.githubassets.com/awesome/huggingface/lerobot" width="32%" alt="huggingface/lerobot: Hugging Face library of models, datasets and tools for real-world robot learning in PyTorch."></a>
+	<a href="https://github.com/isaac-sim/IsaacLab"><img src="https://opengraph.githubassets.com/awesome/isaac-sim/IsaacLab" width="32%" alt="isaac-sim/IsaacLab: GPU-accelerated open-source framework for robot learning, including RL, imitation learning and sim-to-real."></a>
+	<a href="https://github.com/google-deepmind/mujoco"><img src="https://opengraph.githubassets.com/awesome/google-deepmind/mujoco" width="32%" alt="google-deepmind/mujoco: General-purpose physics engine for simulating articulated robots with contact, maintained by Google DeepMind."></a>
+</p>
+
+### AI-Era Skills
+
+- [ROS 2 Documentation](https://docs.ros.org/en/lyrical/) - Official guides, tutorials and API docs for the Lyrical Luth LTS release of the robot middleware.
+- [Hugging Face Robotics Course](https://huggingface.co/learn/robotics-course) - Free self-paced course from classical robotics to RL, imitation learning and foundation models with LeRobot.
+- [OpenCV](https://github.com/opencv/opencv) - Computer vision library for image processing, feature detection, calibration and DNN inference.
+- [Robotic Manipulation (MIT)](https://manipulation.csail.mit.edu/) - Russ Tedrake's MIT course notes and lecture videos on perception, planning and control for manipulation.
+- [NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T) - Open vision-language-action foundation model for humanoid robots, with fine-tuning and LeRobot integration.
+
+### Core Subjects
+
+- [Modern Robotics](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) - Lynch and Park's textbook on mechanics, planning and control, with a free preprint PDF and video lectures.
+- [QUT Robot Academy](https://robotacademy.net.au/) - Free university-level video lessons and full online courses on robotics and robot vision.
+- [Steve Brunton](https://www.youtube.com/@Eigensteve) - Lectures on control theory, dynamical systems and data-driven machine learning for engineers.
+- [Modern Robotics (Northwestern)](https://www.coursera.org/specializations/modernrobotics) - Kevin Lynch's course series on kinematics, dynamics, motion planning and control; free to audit.
+- [Underactuated Robotics](https://underactuated.csail.mit.edu/) - Russ Tedrake's free MIT textbook and course on dynamics, optimization and control for robots.
+
+### Tools & Software
+
+- [Gazebo](https://gazebosim.org/) - Open-source robotics simulator with physics, sensor models and ROS 2 integration.
+- [Nav2](https://github.com/ros-navigation/navigation2) - ROS 2 navigation framework for localization, path planning and control of mobile robots.
+- [MoveIt 2](https://moveit.ai/) - Motion planning, manipulation and kinematics framework for ROS 2 robot arms.
+- [NVIDIA Isaac Sim](https://github.com/isaac-sim/IsaacSim) - Omniverse application for developing, simulating and testing AI-driven robots in virtual worlds.
+- [PX4 Autopilot](https://px4.io/) - Open-source flight control software for drones and other unmanned vehicles.
+- [ArduPilot](https://ardupilot.org/) - Open-source autopilot for multicopters, helicopters, planes, rovers and submarines.
+- [micro-ROS](https://micro.vulcanexus.org/) - Framework that brings ROS 2 to microcontrollers for robot firmware.
+- [Webots](https://cyberbotics.com/) - Open-source desktop robot simulator with ready-made robot models and ROS 2 support.
+- [FreeCAD](https://www.freecad.org/) - Open-source parametric 3D CAD modeller for mechanical design and robot parts.
+- [OpenPLC](https://autonomylogic.com/) - Open-source PLC stack for writing IEC 61131-3 programs and running them on low-cost hardware.
+- [LabVIEW Community Edition](https://www.ni.com/en/shop/labview/select-edition/labview-community-edition.html) - Free non-commercial edition of NI's graphical programming environment for measurement and control.
+
+### Projects & Practice
+
+- [SO-ARM100 (SO-101)](https://github.com/TheRobotStudio/SO-ARM100) - Low-cost, 3D-printable robot arm designed by The Robot Studio to work with LeRobot.
+- [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - Python sample code and textbook for localization, mapping, path planning and control algorithms.
+- [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) - Dual-arm mobile home robot built on LeRobot and SO-101, starting at about $660.
+- [RoboRacer (formerly F1TENTH)](https://roboracer.ai/) - Open-source 1/10-scale autonomous race car platform with a course and an international race series.
+- [NVIDIA Jetson Orin Nano Super Developer Kit](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) - Compact edge AI computer for running vision and generative AI models on robots.
+
+### Competitions & Programs
+
+- [International Rover Challenge](https://roverchallenge.org/) - Space Robotics Society competition where university teams build and operate Mars-analogue rovers.
+- [Intelligent Ground Vehicle Competition (IGVC)](http://www.igvc.org/) - International contest for autonomous ground vehicles that navigate outdoor obstacle courses.
+- [RoboCup](https://www.robocup.org/) - International federation running robot soccer, rescue, @Home and industrial competition leagues.
+
+### Certifications & Internships
+
+- [Universal Robots Academy](https://academy.universal-robots.com/) - Free e-learning on programming Universal Robots collaborative arms, including e-Series and PolyScope X.
+
+### Communities & Channels
+
+- [Open Robotics Discourse](https://discourse.openrobotics.org/) - Official discussion forum of the Open Source Robotics Foundation for ROS and Gazebo users.
+- [r/ROS](https://www.reddit.com/r/ROS/) - Reddit community for ROS and ROS 2 questions, projects and news.
+- [IEEE Robotics and Automation Society](https://www.ieee-ras.org/) - IEEE society for robotics and automation with student chapters, conferences and competitions.
+- [James Bruton](https://www.youtube.com/@jamesbruton) - Engineer building walking robots, exoskeletons and other mechatronic projects from scratch.
 
 ## Contributing
 

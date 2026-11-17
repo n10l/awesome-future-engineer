@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 13 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -21,6 +21,7 @@
 - [Civil Engineering](#civil-engineering)
 - [Chemical Engineering](#chemical-engineering)
 - [Robotics & Mechatronics](#robotics--mechatronics)
+- [Career & Opportunities](#career--opportunities)
 
 ## Computer Science
 
@@ -567,6 +568,71 @@
 - [r/ROS](https://www.reddit.com/r/ROS/) - Reddit community for ROS and ROS 2 questions, projects and news.
 - [IEEE Robotics and Automation Society](https://www.ieee-ras.org/) - IEEE society for robotics and automation with student chapters, conferences and competitions.
 - [James Bruton](https://www.youtube.com/@jamesbruton) - Engineer building walking robots, exoskeletons and other mechatronic projects from scratch.
+
+## Career & Opportunities
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/SimplifyJobs/Summer2027-Internships"><img src="https://opengraph.githubassets.com/awesome/SimplifyJobs/Summer2027-Internships" width="32%" alt="SimplifyJobs/Summer2027-Internships: Daily-updated list of 1,000+ tech internship roles for summer 2027, mostly in North America."></a>
+	<a href="https://github.com/yangshun/tech-interview-handbook"><img src="https://opengraph.githubassets.com/awesome/yangshun/tech-interview-handbook" width="32%" alt="yangshun/tech-interview-handbook: Free interview prep: study plans, algorithm cheatsheets, and behavioral and resume guidance."></a>
+	<a href="https://github.com/jwasham/coding-interview-university"><img src="https://opengraph.githubassets.com/awesome/jwasham/coding-interview-university" width="32%" alt="jwasham/coding-interview-university: Multi-month computer science study plan for becoming a software engineer at a large company."></a>
+</p>
+
+### Student Packs & Credits
+
+- [GitHub Student Developer Pack](https://education.github.com/pack) - Free GitHub Pro, Codespaces, domains, cloud credits and partner tools for verified students.
+- [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) - Free Copilot plan for verified students with code completions, chat and agent usage.
+- [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) - Free access to all JetBrains IDEs and plugins for students.
+- [Azure for Students](https://azure.microsoft.com/en-us/free/students/) - Free $100 Azure credit and free services, renewable yearly while a student; no credit card needed.
+- [Gemini for Students](https://gemini.google/students/) - Free year of Google AI Plus for college students aged 18+, redeemable until 31 Dec 2026.
+- [Notion Education Plan](https://www.notion.com/product/notion-for-education) - Free Notion plan for students with a school email, re-verified yearly.
+
+### Open Source Programs
+
+- [Google Summer of Code](https://summerofcode.withgoogle.com/) - Paid, mentored 90-350 hour open source projects for students and open source newcomers aged 18+.
+- [LFX Mentorship](https://mentorship.linuxfoundation.org/) - Linux Foundation program pairing contributors with mentors for 12-week, stipend-backed terms.
+- [Outreachy](https://www.outreachy.org/) - Paid 3-month remote open source internships ($7,000) for people underrepresented in tech.
+- [Hacktoberfest](https://hacktoberfest.com/) - Annual October open source event; more than 115,000 people took part in 2026.
+
+### Internships
+
+- [Wellfound](https://wellfound.com/) - Startup talent marketplace for finding internships and jobs at early-stage companies.
+- [Internships at Y Combinator Companies](https://www.ycombinator.com/internships) - Summer 2027 internship listings at Y Combinator-backed startups.
+
+### Hackathons & Contests
+
+- [Major League Hacking](https://www.mlh.com/seasons/2027/events) - Calendar of student hackathons around the world, in person and online.
+- [Devpost](https://devpost.com/) - Global directory of online and in-person hackathons with public project galleries.
+- [International Collegiate Programming Contest](https://icpc.global/) - Team-of-three algorithmic contest for university students, from regionals to World Finals.
+- [TCS CodeVita](https://codevita.tcsapps.com/) - Global coding contest for UG and PG students; Season 14 rounds run in December 2026.
+
+### Research
+
+- [arXiv](https://arxiv.org/) - Open-access preprint server where most new CS and AI research appears first.
+- [alphaXiv](https://www.alphaxiv.org/) - Site for discussing and following arXiv papers, with trending papers and AI-assisted literature review.
+- [Hugging Face Daily Papers](https://huggingface.co/papers) - Daily curated AI papers with community upvotes; the retired Papers with Code redirects here.
+- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) - Funded 12-week research internships in Canada for undergraduates from partner countries.
+
+### Higher Studies & Exams
+
+- [GRE General Test](https://www.gre.org/) - Paid; official site for the GRE, required by many MS and PhD programs abroad.
+- [CSRankings](https://csrankings.org/) - Ranks CS departments by faculty publications at top venues; filter by research area and country.
+- [Erasmus Mundus Catalogue](https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en) - Catalogue of funded joint master's degrees offered by university consortia across Europe.
+
+### Interview Prep
+
+- [LeetCode Patterns](https://github.com/seanprashad/leetcode-patterns) - LeetCode questions grouped by pattern for structured, pattern-first interview practice.
+- [System Design in a Hurry](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) - Free Hello Interview primer on the core concepts and technologies behind system design interviews.
+- [Jake's Resume](https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs) - One-page LaTeX resume template on Overleaf, widely used by CS students; MIT-licensed.
+- [Levels.fyi](https://www.levels.fyi/) - Crowdsourced compensation and leveling data for comparing tech offers by company and location.
+
+### Communities & Channels
+
+- [Google Developer Groups](https://gdg.community.dev/) - Find GDG and GDG on Campus chapters for local workshops, talks and DevFest events.
+- [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) - Free full-length courses on programming, computer science, math and AI.
+- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Lectures on LLMs and neural networks, including Deep Dive into LLMs and Zero to Hero.
+- [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Visual math explanations, from linear algebra and calculus to how neural networks learn.
 
 ## Contributing
 

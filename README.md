@@ -8,7 +8,7 @@
 
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 21 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -24,6 +24,7 @@
 - [Chemical Engineering](#chemical-engineering)
 - [Robotics & Mechatronics](#robotics--mechatronics)
 - [Career & Opportunities](#career--opportunities)
+- [Country Guides](#country-guides)
 
 ## Computer Science
 
@@ -635,6 +636,38 @@
 - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) - Free full-length courses on programming, computer science, math and AI.
 - [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Lectures on LLMs and neural networks, including Deep Dive into LLMs and Zero to Hero.
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Visual math explanations, from linear algebra and calculus to how neural networks learn.
+
+## Country Guides
+
+### United States
+
+- [FE Exam (NCEES)](https://ncees.org/exams/fe-exam/) - Fundamentals of Engineering exam, the first step toward a US professional engineering license.
+- [NASA Internships](https://www.nasa.gov/learning-resources/internship-programs/) - Paid internships across NASA centers; most positions require US citizenship.
+- [SAE Collegiate Design Series](https://www.sae.org/attend/student-events) - SAE International student competitions, including Formula SAE and Baja SAE.
+
+### United Kingdom
+
+- [Engineering Council](https://www.engc.org.uk/) - UK regulator for chartered and incorporated engineer registration.
+
+### Europe
+
+- [DAAD RISE Germany](https://www.daad.de/rise/en/) - Summer research internships in Germany for undergraduates from North America, the UK and Ireland.
+- [CERN Summer Student Programme](https://careers.cern/summer) - Summer placements at CERN for physics, engineering and computing students.
+
+### Canada
+
+- [Engineers Canada](https://engineerscanada.ca/) - National body for Canada's engineering regulators, with guidance on becoming a licensed P.Eng.
+
+### Australia
+
+- [Engineers Australia](https://www.engineersaustralia.org.au/) - Professional body for engineers in Australia, with student membership and chartered pathways.
+
+### India
+
+- [NPTEL](https://nptel.ac.in/) - Free IIT and IISc courses with optional proctored certification exams.
+- [GATE 2027](https://gate2027.iitm.ac.in/) - National graduate engineering exam, organised by IIT Madras; exams run 6–21 February 2027.
+- [AICTE National Internship Portal](https://internship.aicte-india.org/) - Government portal with free-to-apply internships from ministries, public companies and private firms.
+- [Smart India Hackathon](https://www.sih.gov.in/) - National student hackathon run by the Ministry of Education and AICTE.
 
 ## Contributing
 

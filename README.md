@@ -29,6 +29,7 @@
 - [Robotics & Mechatronics](#robotics--mechatronics)
 - [Career & Opportunities](#career--opportunities)
 - [Country Guides](#country-guides)
+- [Related](#related)
 
 ## Computer Science
 
@@ -673,6 +674,13 @@
 - [GATE 2027](https://gate2027.iitm.ac.in/) - National graduate engineering exam, organised by IIT Madras; exams run 6–21 February 2027.
 - [AICTE National Internship Portal](https://internship.aicte-india.org/) - Government portal with free-to-apply internships from ministries, public companies and private firms.
 - [Smart India Hackathon](https://www.sih.gov.in/) - National student hackathon run by the Ministry of Education and AICTE.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 

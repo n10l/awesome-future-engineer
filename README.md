@@ -6,9 +6,11 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
+<p align="center">Editions: <b>🌍 Global</b> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a></p>
+
 > What to learn while you're still in college, so AI makes you more valuable, not less. Every branch, mostly free.
 
-<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 

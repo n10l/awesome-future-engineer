@@ -14,6 +14,8 @@
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
+<p align="center">📍 <a href="ai-engineer-roadmap.md"><b>New: AI Engineer Roadmap</b></a> · what to learn, build and ship, stage by stage</p>
+
 ## Contents
 
 - [Computer Science](#computer-science)
@@ -42,7 +44,8 @@
 
 ### AI-Era Roadmap
 
-- [AI Engineer Roadmap](https://roadmap.sh/ai-engineer) - Interactive 2026 roadmap on roadmap.sh covering prompting, embeddings, RAG, agents, MCP and evals.
+- [AI Engineer Roadmap](https://github.com/n10l/awesome-future-engineer/blob/main/ai-engineer-roadmap.md) - Stage-by-stage path to an AI engineering job, with a project and free resources for each stage.
+- [roadmap.sh: AI Engineer](https://roadmap.sh/ai-engineer) - Interactive 2026 roadmap on roadmap.sh covering prompting, embeddings, RAG, agents, MCP and evals.
 - [Teach Yourself Computer Science](https://teachyourselfcs.com/) - Self-study guide to nine core CS subjects, recommending one textbook and one lecture series for each.
 - [Teach Yourself Programming in Ten Years](https://www.norvig.com/21-days.html) - Peter Norvig's classic essay on why real programming skill takes years of deliberate practice.
 - [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) - Keynote from 2025 on Software 3.0, LLMs as a new kind of computer and apps with partial autonomy.
